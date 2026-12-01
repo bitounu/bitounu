@@ -1,4 +1,11 @@
 ## Hi there 👋
+## 🚀 Moje projekty
+
+| Projekt | Opis | Technologie |
+|---|---|---|
+| [Portfolio](https://github.com/TWOJ_LOGIN/portfolio) | Strona osobista | HTML, CSS, JS |
+| [Weather App](https://github.com/TWOJ_LOGIN/weather-app) | Aplikacja pogodowa | React |
+| [CLI Tools](https://github.com/TWOJ_LOGIN/cli-tools) | Narzędzia terminalowe | Python |
 
 <!--
 **bitounu/bitounu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
